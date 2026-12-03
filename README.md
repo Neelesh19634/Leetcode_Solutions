@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1631-path-with-minimum-effort](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1631-path-with-minimum-effort) |
+| [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
 | [4024-nearest-available-drone](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4024-nearest-available-drone) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4107-count-valid-suffix-sorts-i) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
+| [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Heap (Priority Queue)
 |  |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
+| [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Tree
 |  |
@@ -426,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
+| [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Breadth-First Search
