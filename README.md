@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1128-number-of-equivalent-domino-pairs) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Heap (Priority Queue)
 |  |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0347-top-k-frequent-elements](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/0621-task-scheduler) |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1128-number-of-equivalent-domino-pairs) |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [4107-count-valid-suffix-sorts-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Tree
 |  |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1143-longest-common-subsequence](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1143-longest-common-subsequence) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Breadth-First Search
