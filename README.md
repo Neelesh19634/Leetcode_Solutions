@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1631-path-with-minimum-effort](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1631-path-with-minimum-effort) |
+| [3275-k-th-nearest-obstacle-queries](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3275-k-th-nearest-obstacle-queries) |
 | [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
 | [4024-nearest-available-drone](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4024-nearest-available-drone) |
 | [4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4025-minimize-the-maximum-waiting-time-at-synchronized-traffic-lights) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0787-cheapest-flights-within-k-stops](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1046-last-stone-weight](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1046-last-stone-weight) |
 | [1631-path-with-minimum-effort](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1631-path-with-minimum-effort) |
+| [3275-k-th-nearest-obstacle-queries](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3275-k-th-nearest-obstacle-queries) |
 ## Counting
 |  |
 | ------- |
