@@ -1,40 +1,32 @@
 class Solution {
 public:
     vector<int> prisonAfterNDays(vector<int>& cells, int n) {
-
-        unordered_map<string, int> mp;
-        int day = 0;
-
-        while (day < n) {
-
-            string state = "";
-            for (int x : cells) {
-                state += to_string(x);
+        int day=0;
+        unordered_map<string,int> mp;
+        while(day<n){
+            string res="";
+            for(auto &it:cells){
+                res+=to_string(it);
             }
 
-            if (mp.find(state) != mp.end()) {
-                int cycleLength = day - mp[state];
-                int remainingDays = (n - day) % cycleLength;
+            if(mp.find(res)!=mp.end()){
+                int cl=day-mp[res];
+                int rm=(n-day)%cl;
+                n=day+rm;
 
-                n = day + remainingDays;
                 mp.clear();
+            }else {
+                mp[res]=day;
             }
-            else {
-                mp[state] = day;
+             if(day==n) break;
+
+            vector<int> temp(8,0);
+            for(int i=1;i<7;i++){
+                temp[i]=cells[i-1]==cells[i+1]?1:0;
             }
-
-            if (day == n) break;
-
-            vector<int> temp(8, 0);
-
-            for (int i = 1; i < 7; i++) {
-                temp[i] = (cells[i-1] == cells[i+1]) ? 1 : 0;
-            }
-
-            cells = temp;
+            cells=temp;
             day++;
         }
-
         return cells;
     }
 };
