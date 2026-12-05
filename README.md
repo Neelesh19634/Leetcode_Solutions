@@ -353,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/0059-spiral-matrix-ii) |
 | [0735-asteroid-collision](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/0735-asteroid-collision) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -439,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 | [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4106-find-mismatched-segments-between-two-strings) |
 ## Breadth-First Search
@@ -578,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0735-asteroid-collision](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/0735-asteroid-collision) |
 | [0901-online-stock-span](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/0907-sum-of-subarray-minimums) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Doubly-Linked List
 |  |
 | ------- |
