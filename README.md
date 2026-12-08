@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1631-path-with-minimum-effort](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1631-path-with-minimum-effort) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2256-minimum-average-difference) |
 | [3275-k-th-nearest-obstacle-queries](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3275-k-th-nearest-obstacle-queries) |
 | [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
 | [4024-nearest-available-drone](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4024-nearest-available-drone) |
@@ -845,6 +846,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1004-max-consecutive-ones-iii](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2256-minimum-average-difference](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2256-minimum-average-difference) |
 ## Eulerian Circuit
 |  |
 | ------- |
