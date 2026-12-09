@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1631-path-with-minimum-effort](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1631-path-with-minimum-effort) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3275-k-th-nearest-obstacle-queries](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3275-k-th-nearest-obstacle-queries) |
 | [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
 | [4024-nearest-available-drone](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/4024-nearest-available-drone) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1202-smallest-string-with-swaps](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [2301-match-substring-after-replacement](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 | [3527-find-the-most-common-response](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3527-find-the-most-common-response) |
@@ -445,6 +447,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2301-match-substring-after-replacement](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2301-match-substring-after-replacement) |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
@@ -859,4 +862,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Neelesh19634/Leetcode_Solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
