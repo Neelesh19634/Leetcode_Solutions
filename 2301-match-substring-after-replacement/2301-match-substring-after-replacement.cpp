@@ -13,19 +13,19 @@ public:
         }
 
         for(int i = 0; i <= m-n; i++) {
-            bool found = true;
+            bool f = true;
 
             for(int j = 0; j < n; j++) {
                 char c1 = sub[j];
                 char c2 = s[i+j];
 
                 if(c1 != c2 && !mp[c1].count(c2)) {
-                    found = false;
+                    f = false;
                     break;
                 }
             }
 
-            if(found)
+            if(f)
                 return true;
         }
 
